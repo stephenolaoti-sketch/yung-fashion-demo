@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f3ef;
+    color: #222;
+    text-align: center;
+}
+
+nav {
+    background: #111;
+    color: white;
+    padding: 20px;
+}
+
+nav h2 {
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #c9a46a;
+}
+
+header {
+    background: #242424;
+    color: white;
+    padding: 110px 20px;
+}
+
+header p {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+header h1 {
+    font-size: 48px;
+    color: #d6b47c;
+}
+
+.btn {
+    display: inline-block;
+    background: #d6b47c;
+    color: #111;
+    padding: 14px 28px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+section {
+    padding: 65px 20px;
+}
+
+section h2 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+section p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.products div {
+    background: white;
+    padding: 30px;
+    width: 220px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.products h3 {
+    color: #a27a3f;
+}
+
+footer {
+    background: #111;
+    color: white;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+}
